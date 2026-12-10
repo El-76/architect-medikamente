@@ -1,142 +1,359 @@
 <mxfile host="Electron">
   <diagram name="Страница-1" id="sTXmrlSpVgcjytECrsRc">
-    <mxGraphModel dx="1104" dy="730" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1334" dy="890" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Airflow In&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-9">
           <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
-            <mxGeometry height="90" width="170" x="80" y="380" as="geometry" />
+            <mxGeometry height="90" width="170" x="230" y="380" as="geometry" />
           </mxCell>
         </UserObject>
-        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Protected Zone&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-11">
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Quarantine Zone&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-11">
           <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
-            <mxGeometry height="90" width="170" x="300" y="380" as="geometry" />
+            <mxGeometry height="90" width="170" x="430" y="380" as="geometry" />
           </mxCell>
         </UserObject>
-        <UserObject label="ML-classifier" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-12">
+        <UserObject label="ML-classifier&lt;div&gt;custom Python&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-12">
           <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
-            <mxGeometry height="90" width="170" x="530" y="380" as="geometry" />
+            <mxGeometry height="90" width="170" x="660" y="380" as="geometry" />
           </mxCell>
         </UserObject>
-        <UserObject label="Pattern classifier" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-13">
+        <UserObject label="Pattern classifier&lt;div&gt;Presidio + Python&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-13">
           <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
-            <mxGeometry height="90" width="170" x="530" y="500" as="geometry" />
+            <mxGeometry height="90" width="170" x="660" y="500" as="geometry" />
           </mxCell>
         </UserObject>
-        <UserObject label="Manual classification App" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-14">
+        <UserObject label="Manual classification App&lt;div&gt;custom Python&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-14">
           <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
-            <mxGeometry height="90" width="170" x="530" y="620" as="geometry" />
+            <mxGeometry height="90" width="170" x="660" y="620" as="geometry" />
           </mxCell>
         </UserObject>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-15" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-9" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ce0xTvLZU6IYsGcAmkzx-11" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="540" y="660" as="sourcePoint" />
-            <mxPoint x="590" y="610" as="targetPoint" />
+            <mxPoint x="670" y="660" as="sourcePoint" />
+            <mxPoint x="720" y="610" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-16" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-11" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ce0xTvLZU6IYsGcAmkzx-12" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="540" y="660" as="sourcePoint" />
-            <mxPoint x="590" y="610" as="targetPoint" />
+            <mxPoint x="670" y="660" as="sourcePoint" />
+            <mxPoint x="720" y="610" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-17" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-11" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ce0xTvLZU6IYsGcAmkzx-13" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="540" y="660" as="sourcePoint" />
-            <mxPoint x="590" y="610" as="targetPoint" />
+            <mxPoint x="670" y="660" as="sourcePoint" />
+            <mxPoint x="720" y="610" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-18" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-11" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=0.897;exitY=1.031;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.012;entryY=0.404;entryDx=0;entryDy=0;entryPerimeter=0;" target="Ce0xTvLZU6IYsGcAmkzx-14" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="540" y="660" as="sourcePoint" />
-            <mxPoint x="590" y="610" as="targetPoint" />
+            <mxPoint x="670" y="660" as="sourcePoint" />
+            <mxPoint x="720" y="610" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <UserObject label="Airflow classification" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-19">
           <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
-            <mxGeometry height="90" width="170" x="670" y="240" as="geometry" />
+            <mxGeometry height="90" width="170" x="800" y="240" as="geometry" />
           </mxCell>
         </UserObject>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-20" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-12" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="Ce0xTvLZU6IYsGcAmkzx-19" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="640" y="540" as="sourcePoint" />
-            <mxPoint x="690" y="490" as="targetPoint" />
+            <mxPoint x="770" y="540" as="sourcePoint" />
+            <mxPoint x="820" y="490" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-21" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-11" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ce0xTvLZU6IYsGcAmkzx-19" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="640" y="540" as="sourcePoint" />
-            <mxPoint x="690" y="490" as="targetPoint" />
+            <mxPoint x="770" y="540" as="sourcePoint" />
+            <mxPoint x="820" y="490" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-22" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-13" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0.619;entryY=0.967;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryPerimeter=0;" target="Ce0xTvLZU6IYsGcAmkzx-19" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="640" y="540" as="sourcePoint" />
-            <mxPoint x="690" y="490" as="targetPoint" />
+            <mxPoint x="770" y="540" as="sourcePoint" />
+            <mxPoint x="820" y="490" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-23" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-14" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.999;exitY=0.362;exitDx=0;exitDy=0;exitPerimeter=0;" target="Ce0xTvLZU6IYsGcAmkzx-19" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="640" y="540" as="sourcePoint" />
-            <mxPoint x="690" y="490" as="targetPoint" />
+            <mxPoint x="770" y="540" as="sourcePoint" />
+            <mxPoint x="820" y="490" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Restricted zone&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-29">
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Restricted zone&lt;/div&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;S3&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-29">
           <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
-            <mxGeometry height="90" width="170" x="900" y="390" as="geometry" />
+            <mxGeometry height="90" width="170" x="1030" y="390" as="geometry" />
           </mxCell>
         </UserObject>
-        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Raw zone&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-30">
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Raw zone&lt;/div&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;S3&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-30">
           <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
-            <mxGeometry height="90" width="170" x="900" y="540" as="geometry" />
+            <mxGeometry height="90" width="170" x="1030" y="540" as="geometry" />
           </mxCell>
         </UserObject>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-31" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-19" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" target="Ce0xTvLZU6IYsGcAmkzx-29" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="570" y="520" as="sourcePoint" />
-            <mxPoint x="620" y="470" as="targetPoint" />
+            <mxPoint x="700" y="520" as="sourcePoint" />
+            <mxPoint x="750" y="470" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Ce0xTvLZU6IYsGcAmkzx-32" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ce0xTvLZU6IYsGcAmkzx-30" value="">
+        <mxCell id="Ce0xTvLZU6IYsGcAmkzx-32" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-19" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.905;exitY=1.024;exitDx=0;exitDy=0;exitPerimeter=0;" target="Ce0xTvLZU6IYsGcAmkzx-30" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="820" y="330" as="sourcePoint" />
-            <mxPoint x="620" y="470" as="targetPoint" />
+            <mxPoint x="950" y="330" as="sourcePoint" />
+            <mxPoint x="750" y="470" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <UserObject label="Airflow transformation" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-33">
           <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
-            <mxGeometry height="90" width="170" x="1130" y="450" as="geometry" />
+            <mxGeometry height="90" width="170" x="1260" y="450" as="geometry" />
           </mxCell>
         </UserObject>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-34" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-29" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="Ce0xTvLZU6IYsGcAmkzx-33" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="890" y="520" as="sourcePoint" />
-            <mxPoint x="940" y="470" as="targetPoint" />
+            <mxPoint x="1020" y="520" as="sourcePoint" />
+            <mxPoint x="1070" y="470" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-35" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-30" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="Ce0xTvLZU6IYsGcAmkzx-33" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="890" y="520" as="sourcePoint" />
-            <mxPoint x="940" y="470" as="targetPoint" />
+            <mxPoint x="1020" y="520" as="sourcePoint" />
+            <mxPoint x="1070" y="470" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Metadata catalog&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-36">
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Metadata catalog&lt;/div&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Apache Atlas&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="Ce0xTvLZU6IYsGcAmkzx-36">
           <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
-            <mxGeometry height="90" width="170" x="750" y="690" as="geometry" />
+            <mxGeometry height="90" width="170" x="880" y="690" as="geometry" />
           </mxCell>
         </UserObject>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-37" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-19" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=0.824;exitY=0.999;exitDx=0;exitDy=0;exitPerimeter=0;startArrow=classic;startFill=1;" target="Ce0xTvLZU6IYsGcAmkzx-36" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="800" y="480" as="sourcePoint" />
-            <mxPoint x="850" y="430" as="targetPoint" />
+            <mxPoint x="930" y="480" as="sourcePoint" />
+            <mxPoint x="980" y="430" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Ce0xTvLZU6IYsGcAmkzx-38" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-14" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" target="Ce0xTvLZU6IYsGcAmkzx-36" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="800" y="480" as="sourcePoint" />
-            <mxPoint x="850" y="430" as="targetPoint" />
+            <mxPoint x="930" y="480" as="sourcePoint" />
+            <mxPoint x="980" y="430" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Data mart N&lt;/div&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Clickhouse&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="u0KlygagoM2tTC679UZd-1">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="90" width="170" x="1490" y="560" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Data mart 1&lt;/div&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Clickhouse&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="u0KlygagoM2tTC679UZd-2">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="90" width="170" x="1490" y="310" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="u0KlygagoM2tTC679UZd-3" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-33" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u0KlygagoM2tTC679UZd-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1330" y="520" as="sourcePoint" />
+            <mxPoint x="1380" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-4" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-33" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="u0KlygagoM2tTC679UZd-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1330" y="520" as="sourcePoint" />
+            <mxPoint x="1380" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="Analytical tool 1" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="u0KlygagoM2tTC679UZd-5">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="90" width="170" x="1770" y="230" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Analytical tool 2" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="u0KlygagoM2tTC679UZd-6">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="90" width="170" x="1770" y="400" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Analytical tool M" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="u0KlygagoM2tTC679UZd-7">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="90" width="170" x="1770" y="560" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Data mart 2&lt;/div&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Clickhouse&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="u0KlygagoM2tTC679UZd-8">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="90" width="170" x="1490" y="414" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="u0KlygagoM2tTC679UZd-9" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-33" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1.011;exitY=0.619;exitDx=0;exitDy=0;exitPerimeter=0;" target="u0KlygagoM2tTC679UZd-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1400" y="520" as="sourcePoint" />
+            <mxPoint x="1450" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-12" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-2" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="u0KlygagoM2tTC679UZd-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1400" y="520" as="sourcePoint" />
+            <mxPoint x="1450" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-13" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-8" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u0KlygagoM2tTC679UZd-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1400" y="520" as="sourcePoint" />
+            <mxPoint x="1450" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-14" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-2" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="u0KlygagoM2tTC679UZd-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1400" y="520" as="sourcePoint" />
+            <mxPoint x="1450" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-15" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-2" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="u0KlygagoM2tTC679UZd-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1400" y="520" as="sourcePoint" />
+            <mxPoint x="1450" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-16" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-1" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="u0KlygagoM2tTC679UZd-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1400" y="520" as="sourcePoint" />
+            <mxPoint x="1450" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-17" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-8" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="u0KlygagoM2tTC679UZd-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1400" y="520" as="sourcePoint" />
+            <mxPoint x="1450" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-18" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-8" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=-0.012;entryY=0.61;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="u0KlygagoM2tTC679UZd-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1400" y="520" as="sourcePoint" />
+            <mxPoint x="1450" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-19" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-1" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="u0KlygagoM2tTC679UZd-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1400" y="520" as="sourcePoint" />
+            <mxPoint x="1450" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-20" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-1" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="u0KlygagoM2tTC679UZd-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1400" y="520" as="sourcePoint" />
+            <mxPoint x="1450" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="IAM&lt;div&gt;Keycloak&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="u0KlygagoM2tTC679UZd-22">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="90" width="170" x="1490" y="130" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="u0KlygagoM2tTC679UZd-23" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-6" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=0.005;exitY=0.381;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="u0KlygagoM2tTC679UZd-22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1710" y="300" />
+            </Array>
+            <mxPoint x="1520" y="420" as="sourcePoint" />
+            <mxPoint x="1710" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-25" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-22" style="edgeStyle=segmentEdgeStyle;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endFill=0;" target="u0KlygagoM2tTC679UZd-5" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.216" as="geometry">
+            <mxPoint x="1780" y="200" as="sourcePoint" />
+            <mxPoint x="1830" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-26" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-7" style="edgeStyle=segmentEdgeStyle;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=0.023;exitY=0.632;exitDx=0;exitDy=0;exitPerimeter=0;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.6525" as="geometry">
+            <mxPoint x="1580" y="490" as="sourcePoint" />
+            <mxPoint x="1710" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Source 1&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="u0KlygagoM2tTC679UZd-27">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="90" width="170" x="10" y="250" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Source 2&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="u0KlygagoM2tTC679UZd-28">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="90" width="170" x="10" y="360" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Source N&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="u0KlygagoM2tTC679UZd-29">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="90" width="170" x="10" y="540" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="u0KlygagoM2tTC679UZd-30" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-27" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="Ce0xTvLZU6IYsGcAmkzx-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="530" y="530" as="sourcePoint" />
+            <mxPoint x="580" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-31" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-28" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ce0xTvLZU6IYsGcAmkzx-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="530" y="530" as="sourcePoint" />
+            <mxPoint x="580" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u0KlygagoM2tTC679UZd-32" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-29" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="Ce0xTvLZU6IYsGcAmkzx-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="530" y="530" as="sourcePoint" />
+            <mxPoint x="580" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wCda2K2f9nNjDkzaJKoy-4" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-2" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="u0KlygagoM2tTC679UZd-22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1540" y="470" as="sourcePoint" />
+            <mxPoint x="1590" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wCda2K2f9nNjDkzaJKoy-6" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-8" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" target="u0KlygagoM2tTC679UZd-22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1450" y="300" />
+            </Array>
+            <mxPoint x="1410" y="330" as="sourcePoint" />
+            <mxPoint x="1460" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wCda2K2f9nNjDkzaJKoy-7" edge="1" parent="1" source="u0KlygagoM2tTC679UZd-1" style="edgeStyle=segmentEdgeStyle;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=0;exitY=0.667;exitDx=0;exitDy=0;exitPerimeter=0;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.7941" as="geometry">
+            <mxPoint x="1460" y="620" as="sourcePoint" />
+            <mxPoint x="1450" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Policy gate&lt;br&gt;Apache Ranger&lt;/div&gt;" mermaidId="n:portal" mermaidBaseStyle="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#3C7FC0;strokeWidth=2;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" mermaidBaseValue="&lt;div style=&quot;font-size:14px;font-weight:bold;line-height:1.07;white-space:nowrap;&quot;&gt;Портал и мобильное&lt;br&gt;приложение&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:11.48px;margin-top:3px;line-height:1.07;white-space:nowrap;&quot;&gt;Самозапись, уведомления,&lt;br&gt;собственные данные пациента&lt;/div&gt;" id="wCda2K2f9nNjDkzaJKoy-8">
+          <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=24;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Open Sans,sans-serif;" vertex="1">
+            <mxGeometry height="90" width="170" x="1030" y="130" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="wCda2K2f9nNjDkzaJKoy-9" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-19" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=0.959;exitY=0.391;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.021;entryY=0.38;entryDx=0;entryDy=0;entryPerimeter=0;" target="wCda2K2f9nNjDkzaJKoy-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1140" y="520" as="sourcePoint" />
+            <mxPoint x="1190" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wCda2K2f9nNjDkzaJKoy-10" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-36" style="edgeStyle=segmentEdgeStyle;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;startArrow=classic;startFill=1;endFill=0;" target="Ce0xTvLZU6IYsGcAmkzx-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="680" y="610" as="sourcePoint" />
+            <mxPoint x="730" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wCda2K2f9nNjDkzaJKoy-11" edge="1" parent="1" source="Ce0xTvLZU6IYsGcAmkzx-36" style="edgeStyle=segmentEdgeStyle;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=none;defaultLabelBackgroundColor=page;labelPadding=0 4;resizable=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.447;entryY=1.042;entryDx=0;entryDy=0;entryPerimeter=0;endFill=0;startArrow=classic;startFill=1;" target="Ce0xTvLZU6IYsGcAmkzx-33" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.5745" as="geometry">
+            <mxPoint x="1070" y="620" as="sourcePoint" />
+            <mxPoint x="1120" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wCda2K2f9nNjDkzaJKoy-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Изолированная временная приёмная зона для исходных данных до завершения классификации. Доступ только у сервисов загрузки и классификации." vertex="1">
+          <mxGeometry height="30" width="130" x="450" y="527" as="geometry" />
+        </mxCell>
+        <mxCell id="wCda2K2f9nNjDkzaJKoy-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Доступ к витринам по ролям" vertex="1">
+          <mxGeometry height="30" width="60" x="1470" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="wCda2K2f9nNjDkzaJKoy-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Обработанные данные для разрешённой аналитики. Прямые идентификаторы удалены или заменены токенами, поля минимизированы.&lt;br&gt;Доступ сервисам." vertex="1">
+          <mxGeometry height="30" width="200" x="1169" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="wCda2K2f9nNjDkzaJKoy-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Принятые исходные данные без маскирования.&lt;div&gt;Доступ сервисам.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="1150" y="660" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
